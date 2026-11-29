@@ -44,4 +44,4 @@ The successful authenticated POST and owner update tests still need final verifi
 
 ## Commit
 
-Final implementation commit: pending.
+Implementation commit: ecedc68
